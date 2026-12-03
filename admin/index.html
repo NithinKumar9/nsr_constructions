@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NSR Admin</title><link rel="stylesheet" href="admin.css"></head><body>
+<div id="login" class="center"><form id="lf" class="panel"><img src="../assets/logo.png" class="lg" alt="NSR Constructions"><h1>Admin login</h1><div class="pw"><input id="pw" type="password" placeholder="Password" required autofocus><button type="button" id="eye" aria-label="Show password" title="Show password"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/><path class="sl" d="M3 3l18 18"/></svg></button></div><button class="btn">Sign in</button><p id="le" class="err"></p></form></div>
+<div id="app" hidden>
+<header class="top"><img src="../assets/logo.png" alt=""><b>NSR Admin</b><span class="sp"></span><a href="../" target="_blank" class="btn g">View website ↗</a><button id="lo" class="btn g">Log out</button></header>
+<main><div class="bar"><h2>Projects <small id="cnt"></small></h2><button id="add" class="btn">+ Add new project</button></div><div id="list" class="list"></div></main>
+<dialog id="dlg"><form id="pf" class="panel"><h2 id="ttl"></h2>
+<label class="f">Owner / client name<input id="fo" required maxlength="80" placeholder="e.g. Suresh"></label>
+<label class="f">Locality<input id="fa" list="al" maxlength="60" placeholder="e.g. Bandapura"></label><datalist id="al"></datalist>
+<label class="f">Project type<input id="ft" list="tl" maxlength="60"></label><datalist id="tl"><option value="Residential"><option value="Duplex"><option value="Apartment"><option value="Commercial"><option value="Basement + 6 Floors · Duplex"></datalist>
+<label class="f">Details (optional)<textarea id="fn" rows="3" maxlength="400" placeholder="Floors, area, completion notes…"></textarea></label>
+<label class="drop">📷 Click to add photos (first photo is the cover)<input id="fi" type="file" accept="image/*" multiple></label><div id="pv" class="pv"></div>
+<p id="fe" class="err"></p><div class="acts"><button id="sv" class="btn">Save project</button><button type="button" id="cx" class="btn g">Cancel</button></div></form></dialog>
+<div id="toast"></div></div><script src="admin.js"></script></body></html>

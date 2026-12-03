@@ -1,0 +1,175 @@
+[
+  {
+    "id": "p1",
+    "o": "Venkatesh",
+    "a": "Avalahalli",
+    "t": "Duplex",
+    "n": "",
+    "i": [
+      "assets/projects/2.jpg",
+      "assets/projects/3.jpg",
+      "assets/projects/4.jpg"
+    ]
+  },
+  {
+    "id": "p2",
+    "o": "Suresh",
+    "a": "Bandapura",
+    "t": "Duplex",
+    "n": "",
+    "i": [
+      "assets/projects/6.jpg",
+      "assets/projects/5.jpg",
+      "assets/projects/7.jpg"
+    ]
+  },
+  {
+    "id": "p3",
+    "o": "Ganesh",
+    "a": "Avalahalli",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/8.jpg",
+      "assets/projects/9.jpg"
+    ]
+  },
+  {
+    "id": "p4",
+    "o": "Naveen",
+    "a": "Bandapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/10.jpg"
+    ]
+  },
+  {
+    "id": "p5",
+    "o": "Venkataswamy Gowda",
+    "a": "Indiranagar",
+    "t": "Basement + 6 Floors · Duplex",
+    "n": "",
+    "i": [
+      "assets/projects/11.jpg",
+      "assets/projects/12.jpg"
+    ]
+  },
+  {
+    "id": "p6",
+    "o": "Murali",
+    "a": "Siddapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/13.jpg",
+      "assets/projects/14.jpg"
+    ]
+  },
+  {
+    "id": "p7",
+    "o": "Narayana Swamy",
+    "a": "Bandapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/15.jpg"
+    ]
+  },
+  {
+    "id": "p8",
+    "o": "Narayana Swamy",
+    "a": "Bandapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/16.jpg"
+    ]
+  },
+  {
+    "id": "p9",
+    "o": "Murthi",
+    "a": "Channahalli",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/17.jpg",
+      "assets/projects/18.jpg",
+      "assets/projects/19.jpg"
+    ]
+  },
+  {
+    "id": "p10",
+    "o": "Giribabu",
+    "a": "Bandapura",
+    "t": "Duplex",
+    "n": "",
+    "i": [
+      "assets/projects/21.jpg",
+      "assets/projects/20.jpg"
+    ]
+  },
+  {
+    "id": "p11",
+    "o": "Muniraju",
+    "a": "Bandapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/22.jpg"
+    ]
+  },
+  {
+    "id": "p12",
+    "o": "Aachari",
+    "a": "Bandapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/23.jpg"
+    ]
+  },
+  {
+    "id": "p13",
+    "o": "Ravi",
+    "a": "Thyagaraja Nagar",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/24.jpg",
+      "assets/projects/25.jpg"
+    ]
+  },
+  {
+    "id": "p14",
+    "o": "Channa Krishna",
+    "a": "Bandapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/27.jpg",
+      "assets/projects/26.jpg"
+    ]
+  },
+  {
+    "id": "p15",
+    "o": "Thyagaraju",
+    "a": "Avalahalli",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/28.jpg"
+    ]
+  },
+  {
+    "id": "p16",
+    "o": "Vinky",
+    "a": "Siddapura",
+    "t": "Residential",
+    "n": "",
+    "i": [
+      "assets/projects/30.jpg",
+      "assets/projects/29.jpg"
+    ]
+  }
+]
